@@ -1,0 +1,478 @@
+# Aptnex Share Preview — languages/aptnex-share-preview.pot
+# Author: Aptnex
+# Author URI: https://aptnex.com/
+# Copyright (C) 2026 Aptnex
+# SPDX-License-Identifier: GPL-2.0-or-later
+# License URI: https://www.gnu.org/licenses/gpl-2.0.html
+# Package: Aptnex\SharePreview
+# Copyright (C) 2026 Aptnex
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-09T09:42:33+00:00\n"
+"Project-Id-Version: Aptnex Share Preview 0.2.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/aptnex-share-preview\n"
+"X-Domain: aptnex-share-preview\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: aptnex-share-preview.php:3
+msgid "Aptnex Share Preview"
+msgstr ""
+
+#. Description of the plugin
+#: aptnex-share-preview.php:4
+msgid "Share unpublished content through expiring, revocable preview links."
+msgstr ""
+
+#. Author of the plugin
+#: aptnex-share-preview.php:8
+msgid "Aptnex"
+msgstr ""
+
+#: includes/Admin/Screens.php:30
+#: includes/Admin/Screens.php:142
+msgid "Preview Links"
+msgstr ""
+
+#: includes/Admin/Screens.php:32
+#: includes/Admin/Screens.php:40
+#: assets/admin.js:140
+msgid "Share Preview"
+msgstr ""
+
+#: includes/Admin/Screens.php:42
+msgid "Enable JavaScript to manage preview links."
+msgstr ""
+
+#: includes/Admin/Screens.php:127
+#: assets/admin.js:7
+msgid "Active"
+msgstr ""
+
+#: includes/Admin/Screens.php:127
+#: assets/admin.js:7
+msgid "Expired"
+msgstr ""
+
+#: includes/Admin/Screens.php:127
+#: assets/admin.js:7
+#: assets/admin.js:128
+msgid "Revoked"
+msgstr ""
+
+#: includes/Admin/Screens.php:127
+#: assets/admin.js:7
+msgid "No link"
+msgstr ""
+
+#: includes/Admin/Screens.php:131
+msgid "You cannot manage preview links."
+msgstr ""
+
+#: includes/Admin/Screens.php:142
+msgid "Manage links for content you can edit and publish. Previously generated URLs are not stored; regenerate in the editor when you need a new copy."
+msgstr ""
+
+#: includes/Admin/Screens.php:143
+msgid "Link status"
+msgstr ""
+
+#: includes/Admin/Screens.php:145
+msgid "All"
+msgstr ""
+
+#: includes/Admin/Screens.php:148
+msgid "Filter"
+msgstr ""
+
+#: includes/Admin/Screens.php:151
+msgid "Preview storage is unavailable. Try again later."
+msgstr ""
+
+#: includes/Admin/Screens.php:153
+msgid "Preview links you can manage"
+msgstr ""
+
+#: includes/Admin/Screens.php:154
+msgid "Content"
+msgstr ""
+
+#: includes/Admin/Screens.php:154
+msgid "Type"
+msgstr ""
+
+#: includes/Admin/Screens.php:154
+msgid "Status"
+msgstr ""
+
+#: includes/Admin/Screens.php:154
+msgid "Expires (site timezone)"
+msgstr ""
+
+#: includes/Admin/Screens.php:154
+msgid "Actions"
+msgstr ""
+
+#: includes/Admin/Screens.php:163
+msgid "(no title)"
+msgstr ""
+
+#: includes/Admin/Screens.php:166
+msgid "No matching preview links."
+msgstr ""
+
+#: includes/Admin/Screens.php:178
+msgid "Newest links"
+msgstr ""
+
+#: includes/Admin/Screens.php:190
+msgid "Older links"
+msgstr ""
+
+#: includes/Admin/Screens.php:192
+msgid "Enable JavaScript to revoke links here."
+msgstr ""
+
+#: includes/Admin/Screens.php:196
+#: includes/Admin/Screens.php:228
+msgid "You cannot change these settings."
+msgstr ""
+
+#: includes/Admin/Screens.php:201
+msgid "Aptnex Share Preview Settings"
+msgstr ""
+
+#: includes/Admin/Screens.php:205
+msgid "Settings saved. Existing link deadlines are unchanged."
+msgstr ""
+
+#: includes/Admin/Screens.php:205
+msgid "Settings could not be fully saved. Check the values and reload before trying again."
+msgstr ""
+
+#: includes/Admin/Screens.php:209
+msgid "Default expiry"
+msgstr ""
+
+#: includes/Admin/Screens.php:209
+#: assets/admin.js:93
+msgid "Duration unit"
+msgstr ""
+
+#: includes/Admin/Screens.php:211
+#: assets/admin.js:9
+msgid "Minutes"
+msgstr ""
+
+#: includes/Admin/Screens.php:212
+#: assets/admin.js:9
+msgid "Hours"
+msgstr ""
+
+#: includes/Admin/Screens.php:213
+#: assets/admin.js:9
+msgid "Days"
+msgstr ""
+
+#: includes/Admin/Screens.php:214
+#: assets/admin.js:93
+msgid "Seconds"
+msgstr ""
+
+#: includes/Admin/Screens.php:218
+msgid "One minute to 90 days. This default applies only to newly generated links."
+msgstr ""
+
+#: includes/Admin/Screens.php:218
+msgid "Allowed content types"
+msgstr ""
+
+#: includes/Admin/Screens.php:222
+msgid "Removing a content type revokes its links permanently. Re-enabling the type does not restore them. With no types selected, sharing is disabled."
+msgstr ""
+
+#: includes/Admin/Screens.php:223
+msgid "Save Settings"
+msgstr ""
+
+#: includes/Lifecycle.php:30
+msgid "Aptnex Share Preview currently supports single-site installations only."
+msgstr ""
+
+#: includes/Lifecycle.php:33
+msgid "The stored schema is unsupported. Restore a compatible plugin version."
+msgstr ""
+
+#: includes/Lifecycle.php:37
+msgid "The stored preview transport is unsupported."
+msgstr ""
+
+#: includes/Lifecycle.php:40
+msgid "Preview storage could not be created."
+msgstr ""
+
+#: includes/Lifecycle.php:50
+msgid "Activation could not securely initialize preview storage. Try again after resolving the database error."
+msgstr ""
+
+#: includes/Lifecycle.php:68
+#: includes/Lifecycle.php:77
+msgid "This update was not saved because preview security state could not be checked."
+msgstr ""
+
+#: includes/Lifecycle.php:80
+msgid "This update was not saved because its old preview link could not be invalidated. Resolve the database error and try again."
+msgstr ""
+
+#: includes/Lifecycle.php:129
+msgid "Expiry must be between one minute and 90 days."
+msgstr ""
+
+#: includes/Lifecycle.php:142
+#: includes/Lifecycle.php:149
+msgid "Choose valid public post types."
+msgstr ""
+
+#: includes/LinkRepository.php:72
+msgid "Preview storage is unavailable."
+msgstr ""
+
+#: includes/LinkRepository.php:75
+msgid "The link changed. Reload its status before trying again."
+msgstr ""
+
+#: includes/LinkService.php:56
+msgid "This post is not available for sharing."
+msgstr ""
+
+#: includes/LinkService.php:59
+msgid "HTTPS is required to share previews."
+msgstr ""
+
+#: includes/PreviewPolicy.php:28
+#: includes/RestController.php:61
+msgid "Authentication is required."
+msgstr ""
+
+#: includes/PreviewPolicy.php:33
+msgid "You cannot manage this preview."
+msgstr ""
+
+#: includes/PreviewPolicy.php:38
+msgid "Choose a duration between one minute and 90 days, or a valid date with an explicit timezone offset within that range."
+msgstr ""
+
+#: includes/PreviewRenderer.php:34
+#: includes/PreviewTransport.php:77
+#: includes/PreviewTransport.php:83
+#: includes/PreviewTransport.php:131
+#: includes/PreviewTransport.php:144
+msgid "Preview unavailable."
+msgstr ""
+
+#: includes/PreviewTransport.php:94
+msgid "Opening preview"
+msgstr ""
+
+#: includes/PreviewTransport.php:94
+msgid "Preview unavailable. Check the link and enable JavaScript and cookies."
+msgstr ""
+
+#: includes/PreviewTransport.php:94
+msgid "Opening your preview…"
+msgstr ""
+
+#: includes/PreviewTransport.php:94
+msgid "JavaScript and cookies are required to open this preview."
+msgstr ""
+
+#: includes/PreviewTransport.php:114
+msgid "The preview exchange requires a same-origin secure request."
+msgstr ""
+
+#: includes/PreviewTransport.php:126
+msgid "Invalid preview exchange."
+msgstr ""
+
+#: includes/RestController.php:64
+msgid "The security check failed. Reload and try again."
+msgstr ""
+
+#: includes/RestController.php:78
+msgid "Send a JSON body without query parameters."
+msgstr ""
+
+#: includes/RestController.php:82
+msgid "Unexpected request fields."
+msgstr ""
+
+#: includes/RestController.php:86
+msgid "Expected whole-number values."
+msgstr ""
+
+#: includes/RestController.php:90
+msgid "Expected a date with timezone offset."
+msgstr ""
+
+#: assets/admin.js:27
+msgid "Unable to load preview status."
+msgstr ""
+
+#: assets/admin.js:47
+msgid "Choose a duration between one minute and 90 days."
+msgstr ""
+
+#: assets/admin.js:52
+msgid "Choose a valid site-local time. If it occurs twice, select the intended UTC time."
+msgstr ""
+
+#: assets/admin.js:61
+#: assets/admin.js:122
+msgid "Preview revoked."
+msgstr ""
+
+#: assets/admin.js:61
+msgid "Preview created. Copy this link now; it cannot be retrieved after leaving this screen."
+msgstr ""
+
+#: assets/admin.js:65
+msgid "The request did not complete. Check the current status before trying again."
+msgstr ""
+
+#: assets/admin.js:68
+msgid "The link changed in another window. Its status has been refreshed. Review it before trying again."
+msgstr ""
+
+#: assets/admin.js:74
+msgid "Link copied."
+msgstr ""
+
+#: assets/admin.js:75
+msgid "Select the link and copy it manually."
+msgstr ""
+
+#: assets/admin.js:77
+msgid "Anyone with the link can view the latest saved content. Save your changes before sharing. Uploaded media is not made private."
+msgstr ""
+
+#: assets/admin.js:80
+msgid "Save a draft to enable sharing."
+msgstr ""
+
+#: assets/admin.js:80
+msgid "Sharing is unavailable for this content status or type."
+msgstr ""
+
+#: assets/admin.js:82
+msgid "Refresh status"
+msgstr ""
+
+#. translators: %s: The current preview link status.
+#: assets/admin.js:86
+#, js-format
+msgid "Status: %s"
+msgstr ""
+
+#. translators: %1$s: Site-local expiration timestamp. %2$s: Site timezone name.
+#: assets/admin.js:88
+#, js-format
+msgid "Expires: %1$s (%2$s)"
+msgstr ""
+
+#: assets/admin.js:90
+msgid "Expiry"
+msgstr ""
+
+#: assets/admin.js:90
+msgid "Site default"
+msgstr ""
+
+#: assets/admin.js:90
+msgid "Custom duration"
+msgstr ""
+
+#: assets/admin.js:90
+msgid "Exact date and time"
+msgstr ""
+
+#: assets/admin.js:92
+msgid "Duration"
+msgstr ""
+
+#. translators: %s: Site timezone name.
+#: assets/admin.js:97
+#, js-format
+msgid "Expiration in %s"
+msgstr ""
+
+#: assets/admin.js:98
+msgid "This time occurs twice. Choose the intended UTC time."
+msgstr ""
+
+#: assets/admin.js:98
+msgid "Choose a time"
+msgstr ""
+
+#: assets/admin.js:100
+msgid "Regenerate link"
+msgstr ""
+
+#: assets/admin.js:100
+msgid "Generate link"
+msgstr ""
+
+#: assets/admin.js:101
+msgid "Save the post and wait for saving to finish before generating a link."
+msgstr ""
+
+#: assets/admin.js:103
+#: assets/admin.js:128
+msgid "Revoke link"
+msgstr ""
+
+#: assets/admin.js:104
+msgid "Previously generated URLs cannot be retrieved. Regenerate to obtain a new link."
+msgstr ""
+
+#: assets/admin.js:106
+#: assets/admin.js:128
+msgid "Confirm preview action"
+msgstr ""
+
+#: assets/admin.js:107
+#: assets/admin.js:128
+msgid "Revoke this preview link immediately?"
+msgstr ""
+
+#: assets/admin.js:107
+msgid "Generate a new link? Every previously shared link for this content will stop working."
+msgstr ""
+
+#: assets/admin.js:108
+#: assets/admin.js:128
+msgid "Confirm"
+msgstr ""
+
+#: assets/admin.js:109
+#: assets/admin.js:128
+msgid "Cancel"
+msgstr ""
+
+#: assets/admin.js:110
+msgid "New preview link"
+msgstr ""
+
+#: assets/admin.js:110
+msgid "Copy link"
+msgstr ""
+
+#: assets/admin.js:124
+msgid "Unable to revoke the link."
+msgstr ""

@@ -1,0 +1,24 @@
+/**
+ * Aptnex Share Preview — assets/admin.css
+ * Author: Aptnex
+ * Author URI: https://aptnex.com/
+ * Copyright (C) 2026 Aptnex
+ * SPDX-License-Identifier: GPL-2.0-or-later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
+ * Package: Aptnex\SharePreview
+ */
+.aptnex-sp-controls { display: grid; gap: 12px; }
+.aptnex-sp-controls > p { margin: 0; }
+.aptnex-sp-controls .components-base-control { margin-bottom: 0; }
+.aptnex-sp-controls .components-notice { margin: 0; }
+.aptnex-sp-controls .components-button { justify-content: center; max-width: 100%; }
+.aptnex-sp-controls label { display: block; }
+.aptnex-sp-url { display: block; width: 100%; margin: 8px 0; }
+.aptnex-sp-status { font-weight: 600; }
+.aptnex-sp-row [role="alert"] { max-width: 260px; color: #b32d2e; }
+@media screen and (max-width: 782px) {
+	.tools_page_aptnex-share-preview .widefat { table-layout: fixed; overflow-wrap: anywhere; }
+	.tools_page_aptnex-share-preview .widefat th,
+	.tools_page_aptnex-share-preview .widefat td { padding: 8px 5px; }
+	.tools_page_aptnex-share-preview .aptnex-sp-row .components-button { height: auto; min-height: 36px; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+}
